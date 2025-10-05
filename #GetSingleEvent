@@ -1,0 +1,2 @@
+GET /api/events/:id
+Authorization: Bearer <token>

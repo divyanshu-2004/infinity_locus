@@ -1,0 +1,7 @@
+{
+  name: String,
+  email: String (unique),
+  password: String (hashed),
+  role: String (enum: student/organizer/admin),
+  createdAt: Date
+}

@@ -1,0 +1,7 @@
+PATCH /api/registrations/:registrationId/status
+Authorization: Bearer <token>
+Content-Type: application/json
+
+{
+  "status": "approved"  // approved | rejected
+}

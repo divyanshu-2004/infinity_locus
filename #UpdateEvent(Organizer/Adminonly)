@@ -1,0 +1,8 @@
+PUT /api/events/:id
+Authorization: Bearer <token>
+Content-Type: application/json
+
+{
+  "title": "Updated Title",
+  "maxAttendees": 150
+}

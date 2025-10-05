@@ -1,0 +1,12 @@
+POST /api/events
+Authorization: Bearer <token>
+Content-Type: application/json
+
+{
+  "title": "Tech Workshop",
+  "description": "Learn React.js",
+  "date": "2025-10-15T10:00:00",
+  "location": "Auditorium A",
+  "maxAttendees": 100,
+  "category": "technical"
+}

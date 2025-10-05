@@ -1,0 +1,2 @@
+GET /api/registrations/events/:eventId
+Authorization: Bearer <token>

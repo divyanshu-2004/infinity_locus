@@ -1,0 +1,2 @@
+GET /api/auth/me
+Authorization: Bearer <token>

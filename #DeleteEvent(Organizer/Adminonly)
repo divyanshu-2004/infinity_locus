@@ -1,0 +1,2 @@
+DELETE /api/events/:id
+Authorization: Bearer <token>

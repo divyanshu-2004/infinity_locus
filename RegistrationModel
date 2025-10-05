@@ -1,0 +1,7 @@
+{
+  event: ObjectId (ref: Event),
+  user: ObjectId (ref: User),
+  status: String (enum: pending/approved/rejected),
+  registeredAt: Date,
+  updatedAt: Date
+}

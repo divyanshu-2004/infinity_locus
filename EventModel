@@ -1,0 +1,11 @@
+{
+  title: String,
+  description: String,
+  date: Date,
+  location: String,
+  maxAttendees: Number,
+  organizer: ObjectId (ref: User),
+  category: String (enum),
+  status: String (enum: upcoming/ongoing/completed/cancelled),
+  createdAt: Date
+}

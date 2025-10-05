@@ -1,0 +1,2 @@
+POST /api/registrations/events/:eventId/register
+Authorization: Bearer <token>
