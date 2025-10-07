@@ -1,6 +1,6 @@
 # Campus Event Platform
 
-A full-stack real-time campus event management platform with role-based access control.
+A full-stack real-time campus event management platform with RBAC(role-based access control).
 
 ## Features
 
@@ -26,7 +26,7 @@ A full-stack real-time campus event management platform with role-based access c
 - MongoDB + Mongoose
 - WebSocket (ws library)
 - JWT for authentication
-- bcryptjs for password hashing
+- bcrypt.js for password hashing
 
 ### Frontend
 - React.js
@@ -39,4 +39,3 @@ A full-stack real-time campus event management platform with role-based access c
 - Docker & Docker Compose
 - Nginx for frontend serving
 
-## Project Structure
